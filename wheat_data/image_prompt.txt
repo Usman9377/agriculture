@@ -1,0 +1,7 @@
+**Prompt for AI Image Generator (Midjourney / DALL-E 3):**
+
+> **Subject:** A cinematic, wide-angle shot of a golden wheat field at golden hour, portraying abundance and agricultural scale. 
+> **Overlay:** Integrated into the sky or landscape are subtle, glowing futuristic data visualizations—floating holographic bar charts and trend lines in white and amber light, representing economic growth and cost tracking.
+> **Text:** The text "USDA WHEAT ANALYSIS" appears in a clean, modern, sans-serif font, centrally placed or elegantly integrated into the negative space of the sky.
+> **Style:** Photorealistic, 8k resolution, highly detailed, warm lighting, professional financial aesthetic, depth of field.
+> **Mood:** Prosperous, analytical, data-driven, organic yet modern.
